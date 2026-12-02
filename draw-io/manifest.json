@@ -1,0 +1,40 @@
+{
+  "id": "drawio",
+  "name": "drawio",
+  "version": "1.0.0",
+  "package_type": "mcp",
+  "description": "Connector for draw.io using the official MCP server. Generate editable draw.io diagrams and flowcharts by describing it to WorkSwarm.",
+  "display_name": {
+    "zh": "draw.io",
+    "en": "draw.io"
+  },
+  "display_description": {
+    "zh": "通过 draw.io 官方 MCP 服务，用一句话描述即可生成可编辑的 draw.io 图表：支持 draw.io XML、Mermaid 和 CSV 输入，绘制流程图、组织架构图、时序图与架构图，可搜索上万种图形库，并在浏览器中打开 draw.io 编辑器继续编辑。基于官方 @drawio/mcp 服务，社区连接器，非 draw.io 官方出品；需要本机可用的 Node.js（WorkSwarm 自带）。",
+    "en": "Create editable draw.io diagrams from a description using draw.io's official MCP server: draw flowcharts, org charts, sequence and architecture diagrams from draw.io XML, Mermaid or CSV, search over 10,000 shapes, and open the result in the draw.io editor in your browser. Built on the official @drawio/mcp server; community connector, not made by draw.io; requires Node.js (bundled with WorkSwarm)."
+  },
+  "examples": {
+    "zh": [
+      "画一张客户退款流程的流程图",
+      "创建一张包含 VPC、子网和安全组的 AWS 架构图",
+      "把这段 Mermaid 时序图转换成可编辑的 draw.io 图表",
+      "用这份 CSV 生成组织架构图并在 draw.io 中打开"
+    ],
+    "en": [
+      "Draw a flowchart of a customer refund process",
+      "Create an AWS architecture diagram with VPC, subnets and security groups",
+      "Turn this Mermaid sequence diagram into an editable draw.io diagram",
+      "Build an org chart from this CSV and open it in draw.io"
+    ]
+  },
+  "tags": ["diagrams", "drawio", "flowchart", "mermaid", "architecture"],
+  "icon": "icon.png",
+  "integration": {
+    "type": "stdio-mcp",
+    "file": "mcp.json"
+  },
+  "skills": [
+    {
+      "dir": "skills"
+    }
+  ]
+}

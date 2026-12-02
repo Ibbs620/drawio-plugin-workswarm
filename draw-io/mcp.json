@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "draw-io": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@0.15.2", "https://mcp.draw.io/mcp"],
+      "timeout": 300
+    }
+  }
+}
